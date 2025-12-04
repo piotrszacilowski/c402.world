@@ -1,0 +1,2 @@
+export const QUEEN_ERC20_BASE_ADDRESS =
+  "0xB22a793a81ff5b6Ad37F40d5FE1E0AC4184d52F3"; // tony now
